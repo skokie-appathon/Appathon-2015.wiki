@@ -10,5 +10,8 @@ If you have a Skokie Public Library card, you can quickly access the following r
 
 Computers books are nearby, just past the Computer Commons. Here's a few call numbers you might need:
 
+- HTML: 006.74 HTML
+- CSS: 006.7 CSS
 - JavaScript: 005.2762 JAVAS
-- 006.74 HTML
+- iOS development: 005.265
+- Android app development: 004.167 ANDRO
