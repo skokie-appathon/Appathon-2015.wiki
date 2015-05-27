@@ -40,6 +40,15 @@ Here are a few things for you to consider as you're planning and executing your 
 <br>
 <br>
 <br>
+## Validating solution
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 ## What challenges do you need to overcome to build your solution?
 
 * What don't you know about your problem or users?
