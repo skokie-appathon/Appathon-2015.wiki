@@ -15,3 +15,9 @@ Computers books are nearby, just past the Computer Commons. Here's a few call nu
 - JavaScript: 005.2762 JAVAS
 - iOS development: 005.265
 - Android app development: 004.167 ANDRO
+
+## Village resources
+
+- [Census info](http://www.skokie.org/Census.cfm)
+- [Maps](http://www.skokie.org/Maps.cfm)
+- [A to Z list of services](http://www.skokie.org/atozserviceguide.cfm)
