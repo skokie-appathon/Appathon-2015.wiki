@@ -5,8 +5,12 @@ Here are a few things for you to consider as you're planning and executing your 
 * Do you understand the problem? 
 * Can you define the problem in a sentence? In three words?
 * If it's a big problem, can you break it down to something smaller and more manageable?
-
-
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 
 
