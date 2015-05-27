@@ -31,7 +31,7 @@ Here are a few things for you to consider as you're planning and executing your 
 * How will your app solve this problem?
 * What parts of the problem won't it solve?
 * What solutions already exist, how is your's different?
-* Can you sum up the benefit 
+* Can you sum up the benefit of your solution in a sentence.
 <br>
 <br>
 <br>
