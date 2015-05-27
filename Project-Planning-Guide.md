@@ -42,7 +42,7 @@ Here are a few things for you to consider as you're planning and executing your 
 
 
 
-## What challenges do you need to overcame to build your solution?
+## What challenges do you need to overcome to build your solution?
 
 * What don't you know about your problem or users?
 * What technical skills do you lack?
